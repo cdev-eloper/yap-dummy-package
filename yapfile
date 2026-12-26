@@ -1,8 +1,11 @@
 {
-    "dependencies": [
-        "bar"
+    "name": "foo",
+    "packages": [
+        {
+            "name": "bar",
+            "source": ""
+        }
     ],
-    "directories": [],
-    "custom": [],
-    "version": 2.0
+    "managed": [],
+    "version": "3.0"
 }
